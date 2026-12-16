@@ -110,9 +110,9 @@ gade/
 
 ## About the Author
 
-Designed and built by **[Your Name]**, Senior Software Engineer and Solutions Architect with **20+ years of experience** delivering production systems.
+Designed and built by Germán Ramos, Senior Software Engineer and Solutions Architect with **20+ years of experience** delivering production systems.
 
 This project is built on a practical conviction: the real challenge of AI in enterprise engineering is not generating more lines of code—it is **preserving control, quality, and predictability when the marginal cost of writing code approaches zero**.
 
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- **Contact:** your.email@example.com
+- **LinkedIn:** [linkedin.com/in/germanramosgarcia](https://linkedin.com/in/germanramosgarcia)
+- **Contact:** german.ramos@gmail.com
